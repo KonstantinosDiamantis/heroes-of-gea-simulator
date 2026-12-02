@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101611">
+  <title>Heroes of Gea · 1v1</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="./" aria-label="Heroes of Gea">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-3.5 7-10V5l-7-3-7 3v7c0 6.5 7 10 7 10Z"/><path d="M12 7v9m-3-6h6"/></svg>
+        <span><strong>Heroes of Gea</strong><small>DUEL TABLE</small></span>
+      </a>
+      <nav aria-label="Πλοήγηση"><button id="catalog-btn" class="quiet">Συλλογή</button><a class="quiet" href="rules.md" target="_blank" rel="noopener">Κανόνες</a></nav>
+      <span class="version" title="Πειραματική έκδοση κανόνων v07"><i></i> V07 PLAYTEST</span>
+    </div>
+  </header>
+  <main id="app" aria-busy="true"><div class="loading">Φόρτωση καταλόγου…</div></main>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal" aria-label="Προβολή καρτών"><div class="dialog-head"><h2 id="modal-title"></h2><button class="quiet" id="modal-close" aria-label="Κλείσιμο">Κλείσιμο</button></div><div id="modal-content"></div></dialog>
+</body>
+</html>
