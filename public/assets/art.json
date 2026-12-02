@@ -1,0 +1,734 @@
+{
+  "Aegeon": {
+    "image": null,
+    "template": "aegeaon"
+  },
+  "Althyr": {
+    "image": null,
+    "template": "althyr"
+  },
+  "Culzaoun": {
+    "image": null,
+    "template": "culzaoun"
+  },
+  "Doryn": {
+    "image": null,
+    "template": "doryn"
+  },
+  "Drakonia": {
+    "image": null,
+    "template": "drakonia"
+  },
+  "Elvenon": {
+    "image": null,
+    "template": "elvenon"
+  },
+  "Evgar": {
+    "image": null,
+    "template": "evgar"
+  },
+  "Frostulf": {
+    "image": null,
+    "template": "frostulf"
+  },
+  "Gobmire": {
+    "image": null,
+    "template": "gobmire"
+  },
+  "HagZur": {
+    "image": null,
+    "template": "hagzur"
+  },
+  "Necroth": {
+    "image": null,
+    "template": "necroth"
+  },
+  "Noctyra": {
+    "image": null,
+    "template": "noctyra"
+  },
+  "Solar": {
+    "image": null,
+    "template": "solar"
+  },
+  "Stonebarrow": {
+    "image": null,
+    "template": "stonebarrow"
+  },
+  "Trollenheim": {
+    "image": null,
+    "template": "trollheim"
+  },
+  "Vaelora": {
+    "image": null,
+    "template": "vaelora"
+  },
+  "Sea Bastion": {
+    "image": "assets/card-017.webp",
+    "template": "aegeaon"
+  },
+  "Rootwatch Grove": {
+    "image": "assets/card-018.webp",
+    "template": "althyr"
+  },
+  "Stormcoil Reactor": {
+    "image": "assets/card-019.webp",
+    "template": "culzaoun"
+  },
+  "Imperial War Gate": {
+    "image": "assets/card-020.webp",
+    "template": "doryn"
+  },
+  "Ember Dojo": {
+    "image": "assets/card-021.webp",
+    "template": "drakonia"
+  },
+  "Astral Aegis Spire": {
+    "image": "assets/card-022.webp",
+    "template": "elvenon"
+  },
+  "Lionheart Keep": {
+    "image": "assets/card-023.webp",
+    "template": "evgar"
+  },
+  "Frostfang Lodge": {
+    "image": "assets/card-024.webp",
+    "template": "frostulf"
+  },
+  "Scrap Mortar Yard": {
+    "image": "assets/card-025.webp",
+    "template": "gobmire"
+  },
+  "Bloodtusk War Totem": {
+    "image": "assets/card-026.webp",
+    "template": "hagzur"
+  },
+  "Bonewake Crypt": {
+    "image": "assets/card-027.webp",
+    "template": "necroth"
+  },
+  "Veil Obelisk": {
+    "image": "assets/card-028.webp",
+    "template": "noctyra"
+  },
+  "Sunforge Pyramid": {
+    "image": "assets/card-029.webp",
+    "template": "solar"
+  },
+  "Ironbore Foundry": {
+    "image": "assets/card-030.webp",
+    "template": "stonebarrow"
+  },
+  "Rootwall Bastion": {
+    "image": "assets/card-031.webp",
+    "template": "trollheim"
+  },
+  "Coral Tidegate": {
+    "image": "assets/card-032.webp",
+    "template": "vaelora"
+  },
+  "Ayemon": {
+    "image": "assets/card-033.webp",
+    "template": "aegeaon"
+  },
+  "Hoplites team": {
+    "image": "assets/card-034.webp",
+    "template": "aegeaon"
+  },
+  "Iole Starwing": {
+    "image": "assets/card-035.webp",
+    "template": "aegeaon"
+  },
+  "Kyanthea Waveborn": {
+    "image": "assets/card-036.webp",
+    "template": "aegeaon"
+  },
+  "Kyron the One-Eyed": {
+    "image": "assets/card-037.webp",
+    "template": "aegeaon"
+  },
+  "MINI TALOS": {
+    "image": "assets/card-038.webp",
+    "template": "aegeaon"
+  },
+  "TALOS": {
+    "image": "assets/card-039.webp",
+    "template": "aegeaon"
+  },
+  "Thalios Hookbearer": {
+    "image": "assets/card-040.webp",
+    "template": "aegeaon"
+  },
+  "Aelira Stormfeather": {
+    "image": "assets/card-041.webp",
+    "template": "althyr"
+  },
+  "Elder Oakheart": {
+    "image": "assets/card-042.webp",
+    "template": "althyr"
+  },
+  "Kalvira": {
+    "image": "assets/card-043.webp",
+    "template": "althyr"
+  },
+  "Sylwen Greeneye": {
+    "image": "assets/card-044.webp",
+    "template": "althyr"
+  },
+  "Thalanor Wildroot": {
+    "image": "assets/card-045.webp",
+    "template": "althyr"
+  },
+  "The Court of Lightwings": {
+    "image": "assets/card-046.webp",
+    "template": "althyr"
+  },
+  "The Three Thornbound": {
+    "image": "assets/card-047.webp",
+    "template": "althyr"
+  },
+  "AXIOM-9": {
+    "image": "assets/card-048.webp",
+    "template": "culzaoun"
+  },
+  "Captain Elara Voss": {
+    "image": "assets/card-049.webp",
+    "template": "culzaoun"
+  },
+  "Doctor Veyron Flask": {
+    "image": "assets/card-050.webp",
+    "template": "culzaoun"
+  },
+  "Doctor Yapes": {
+    "image": "assets/card-051.webp",
+    "template": "culzaoun"
+  },
+  "Law Squad": {
+    "image": "assets/card-052.webp",
+    "template": "culzaoun"
+  },
+  "Pipwick Geargrin": {
+    "image": "assets/card-053.webp",
+    "template": "culzaoun"
+  },
+  "Silas Brasshot": {
+    "image": "assets/card-054.webp",
+    "template": "culzaoun"
+  },
+  "Skrat Foul-Tail": {
+    "image": "assets/card-055.webp",
+    "template": "culzaoun"
+  },
+  "Tink Cloudgear": {
+    "image": "assets/card-056.webp",
+    "template": "culzaoun"
+  },
+  "Aquila Skyguard": {
+    "image": "assets/card-057.webp",
+    "template": "doryn"
+  },
+  "Constantin Adamantguard": {
+    "image": "assets/card-058.webp",
+    "template": "doryn"
+  },
+  "Darios Fenn": {
+    "image": "assets/card-059.webp",
+    "template": "doryn"
+  },
+  "Hierophant Neocritus": {
+    "image": "assets/card-060.webp",
+    "template": "doryn"
+  },
+  "Leontius Shieldbearer": {
+    "image": "assets/card-061.webp",
+    "template": "doryn"
+  },
+  "Maximian Bloodwarden": {
+    "image": "assets/card-062.webp",
+    "template": "doryn"
+  },
+  "Morvos the Jester": {
+    "image": "assets/card-063.webp",
+    "template": "doryn"
+  },
+  "The Three Eagles": {
+    "image": "assets/card-064.webp",
+    "template": "doryn"
+  },
+  "Ursos the Bulwark": {
+    "image": "assets/card-065.webp",
+    "template": "doryn"
+  },
+  "Valeria Stormfire": {
+    "image": "assets/card-066.webp",
+    "template": "doryn"
+  },
+  "Akari, Aori and Kinri": {
+    "image": "assets/card-067.webp",
+    "template": "drakonia"
+  },
+  "Akio Masamori": {
+    "image": "assets/card-068.webp",
+    "template": "drakonia"
+  },
+  "Daigo Tetsuyama, the Living Mountain": {
+    "image": "assets/card-069.webp",
+    "template": "drakonia"
+  },
+  "Jin Bao": {
+    "image": "assets/card-070.webp",
+    "template": "drakonia"
+  },
+  "Koyosi": {
+    "image": "assets/card-071.webp",
+    "template": "drakonia"
+  },
+  "Master Shenzai, the Thousandfold Blade": {
+    "image": "assets/card-072.webp",
+    "template": "drakonia"
+  },
+  "Po": {
+    "image": "assets/card-073.webp",
+    "template": "drakonia"
+  },
+  "Renji Kurobane": {
+    "image": "assets/card-074.webp",
+    "template": "drakonia"
+  },
+  "Ryuzan Arashimori, Rider of the Crimson Flame": {
+    "image": "assets/card-075.webp",
+    "template": "drakonia"
+  },
+  "Shuren Kaori": {
+    "image": "assets/card-076.webp",
+    "template": "drakonia"
+  },
+  "Wukong": {
+    "image": "assets/card-077.webp",
+    "template": "drakonia"
+  },
+  "Elysara Dawnhand": {
+    "image": "assets/card-078.webp",
+    "template": "elvenon"
+  },
+  "Kaelith Sunbow": {
+    "image": "assets/card-079.webp",
+    "template": "elvenon"
+  },
+  "Lerthin and Kalira": {
+    "image": "assets/card-080.webp",
+    "template": "elvenon"
+  },
+  "Nevran Frosthorn": {
+    "image": "assets/card-081.webp",
+    "template": "elvenon"
+  },
+  "Queen Otulissa": {
+    "image": "assets/card-082.webp",
+    "template": "elvenon"
+  },
+  "Sylvaris Twinblade": {
+    "image": "assets/card-083.webp",
+    "template": "elvenon"
+  },
+  "Therin Silverbow": {
+    "image": "assets/card-084.webp",
+    "template": "elvenon"
+  },
+  "Vaelorin Starweaver": {
+    "image": "assets/card-085.webp",
+    "template": "elvenon"
+  },
+  "Alderyx, Guardian of the Hearth": {
+    "image": "assets/card-086.webp",
+    "template": "evgar"
+  },
+  "Aldric Crownwall": {
+    "image": "assets/card-087.webp",
+    "template": "evgar"
+  },
+  "Graven Stonewing": {
+    "image": "assets/card-088.webp",
+    "template": "evgar"
+  },
+  "Merovan the Grey": {
+    "image": "assets/card-089.webp",
+    "template": "evgar"
+  },
+  "Princess Elowen Brightcrown": {
+    "image": "assets/card-090.webp",
+    "template": "evgar"
+  },
+  "Ser Garan Vale": {
+    "image": "assets/card-091.webp",
+    "template": "evgar"
+  },
+  "Ser Meegan Ight": {
+    "image": "assets/card-092.webp",
+    "template": "evgar"
+  },
+  "The Guard of Seven": {
+    "image": "assets/card-093.webp",
+    "template": "evgar"
+  },
+  "Bjorn and Sten": {
+    "image": "assets/card-094.webp",
+    "template": "frostulf"
+  },
+  "Eiralyth, the Aurora Dragon": {
+    "image": "assets/card-095.webp",
+    "template": "frostulf"
+  },
+  "Eirik Runebinder": {
+    "image": "assets/card-096.webp",
+    "template": "frostulf"
+  },
+  "Hroth the White": {
+    "image": "assets/card-097.webp",
+    "template": "frostulf"
+  },
+  "Ragna Frostspear": {
+    "image": "assets/card-098.webp",
+    "template": "frostulf"
+  },
+  "Sigrun Stormshield": {
+    "image": "assets/card-099.webp",
+    "template": "frostulf"
+  },
+  "The Frostfang Pack": {
+    "image": "assets/card-100.webp",
+    "template": "frostulf"
+  },
+  "Blimzo Skybomb": {
+    "image": "assets/card-101.webp",
+    "template": "gobmire"
+  },
+  "Fizzik Boomgear": {
+    "image": "assets/card-102.webp",
+    "template": "gobmire"
+  },
+  "Glumbo Miremaw": {
+    "image": "assets/card-103.webp",
+    "template": "gobmire"
+  },
+  "Grumbo Ironbelly": {
+    "image": "assets/card-104.webp",
+    "template": "gobmire"
+  },
+  "Klink and Krank": {
+    "image": "assets/card-105.webp",
+    "template": "gobmire"
+  },
+  "Nib and Nob": {
+    "image": "assets/card-106.webp",
+    "template": "gobmire"
+  },
+  "Pogo Crookedwing": {
+    "image": "assets/card-107.webp",
+    "template": "gobmire"
+  },
+  "Raz Grinsword": {
+    "image": "assets/card-108.webp",
+    "template": "gobmire"
+  },
+  "Skit Lizardrider": {
+    "image": "assets/card-109.webp",
+    "template": "gobmire"
+  },
+  "Zik Quickdart": {
+    "image": "assets/card-110.webp",
+    "template": "gobmire"
+  },
+  "Drogath Ironjaw": {
+    "image": "assets/card-111.webp",
+    "template": "hagzur"
+  },
+  "Goruk Tuskboar": {
+    "image": "assets/card-112.webp",
+    "template": "hagzur"
+  },
+  "Kragas Fourfist": {
+    "image": "assets/card-113.webp",
+    "template": "hagzur"
+  },
+  "Mogndun War-Elephant": {
+    "image": "assets/card-114.webp",
+    "template": "hagzur"
+  },
+  "Nazgul": {
+    "image": "assets/card-115.webp",
+    "template": "hagzur"
+  },
+  "The Five Irontusks": {
+    "image": "assets/card-116.webp",
+    "template": "hagzur"
+  },
+  "Ashmaw": {
+    "image": "assets/card-117.webp",
+    "template": "necroth"
+  },
+  "Azan and Izkan": {
+    "image": "assets/card-118.webp",
+    "template": "necroth"
+  },
+  "Azrak Worldrender": {
+    "image": "assets/card-119.webp",
+    "template": "necroth"
+  },
+  "beholder": {
+    "image": "assets/card-120.webp",
+    "template": "necroth"
+  },
+  "Lord Vaedric Bloodveil": {
+    "image": "assets/card-121.webp",
+    "template": "necroth"
+  },
+  "Morostra, the Hollow Reaper": {
+    "image": "assets/card-122.webp",
+    "template": "necroth"
+  },
+  "Noxvir, the Living Dread": {
+    "image": "assets/card-123.webp",
+    "template": "necroth"
+  },
+  "Ossivar, King of Ashen Bones": {
+    "image": "assets/card-124.webp",
+    "template": "necroth"
+  },
+  "Ser Morkan the Headless": {
+    "image": "assets/card-125.webp",
+    "template": "necroth"
+  },
+  "The Hollow Legion": {
+    "image": "assets/card-126.webp",
+    "template": "necroth"
+  },
+  "Vorgka, Mother of Curses": {
+    "image": "assets/card-127.webp",
+    "template": "necroth"
+  },
+  "Cethrax Darkmantis": {
+    "image": "assets/card-128.webp",
+    "template": "noctyra"
+  },
+  "Cyxana Duskeye": {
+    "image": "assets/card-129.webp",
+    "template": "noctyra"
+  },
+  "Darth Gelumin": {
+    "image": "assets/card-130.webp",
+    "template": "noctyra"
+  },
+  "Nyxaca Nightclaw": {
+    "image": "assets/card-131.webp",
+    "template": "noctyra"
+  },
+  "Ser Vael Noctis": {
+    "image": "assets/card-132.webp",
+    "template": "noctyra"
+  },
+  "The Three Umbra": {
+    "image": "assets/card-133.webp",
+    "template": "noctyra"
+  },
+  "Vargan Moonrender": {
+    "image": "assets/card-134.webp",
+    "template": "noctyra"
+  },
+  "Velmora Gravewhisper": {
+    "image": "assets/card-135.webp",
+    "template": "noctyra"
+  },
+  "Vesper Kane, the Death-Dealt": {
+    "image": "assets/card-136.webp",
+    "template": "noctyra"
+  },
+  "Azahar, the Sun Sovereign": {
+    "image": "assets/card-137.webp",
+    "template": "solar"
+  },
+  "Azram, Colossus of the Sun": {
+    "image": "assets/card-138.webp",
+    "template": "solar"
+  },
+  "Azyyz": {
+    "image": "assets/card-139.webp",
+    "template": "solar"
+  },
+  "Jazanar ,The Mighty Giant": {
+    "image": "assets/card-140.webp",
+    "template": "solar"
+  },
+  "Nahara and Zahri": {
+    "image": "assets/card-141.webp",
+    "template": "solar"
+  },
+  "Sarek Sunscale": {
+    "image": "assets/card-142.webp",
+    "template": "solar"
+  },
+  "Setkar the Bound": {
+    "image": "assets/card-143.webp",
+    "template": "solar"
+  },
+  "Zaphir Dawnwing": {
+    "image": "assets/card-144.webp",
+    "template": "solar"
+  },
+  "Borin Cloudrider": {
+    "image": "assets/card-145.webp",
+    "template": "stonebarrow"
+  },
+  "Brom Boarhelm": {
+    "image": "assets/card-146.webp",
+    "template": "stonebarrow"
+  },
+  "Durgan Blackaxe": {
+    "image": "assets/card-147.webp",
+    "template": "stonebarrow"
+  },
+  "Hilder Ironshot": {
+    "image": "assets/card-148.webp",
+    "template": "stonebarrow"
+  },
+  "Kraggi Twins": {
+    "image": "assets/card-149.webp",
+    "template": "stonebarrow"
+  },
+  "Moria Hogs": {
+    "image": "assets/card-150.webp",
+    "template": "stonebarrow"
+  },
+  "The Iron Fellowship": {
+    "image": "assets/card-151.webp",
+    "template": "stonebarrow"
+  },
+  "Torvik Deepdelver": {
+    "image": "assets/card-152.webp",
+    "template": "stonebarrow"
+  },
+  "Borik Rootdelver": {
+    "image": "assets/card-153.webp",
+    "template": "trollheim"
+  },
+  "Brangar Warcrimer": {
+    "image": "assets/card-154.webp",
+    "template": "trollheim"
+  },
+  "King Grondar": {
+    "image": "assets/card-155.webp",
+    "template": "trollheim"
+  },
+  "Nhalgor, the Frostbound Wyrm": {
+    "image": "assets/card-156.webp",
+    "template": "trollheim"
+  },
+  "The Moss Ambushers": {
+    "image": "assets/card-157.webp",
+    "template": "trollheim"
+  },
+  "Thrum Stonehand": {
+    "image": "assets/card-158.webp",
+    "template": "trollheim"
+  },
+  "Yrsa Ironbolt": {
+    "image": "assets/card-159.webp",
+    "template": "trollheim"
+  },
+  "Auleris": {
+    "image": "assets/card-160.webp",
+    "template": "vaelora"
+  },
+  "Azura Blueflame": {
+    "image": "assets/card-161.webp",
+    "template": "vaelora"
+  },
+  "Eytukan": {
+    "image": "assets/card-162.webp",
+    "template": "vaelora"
+  },
+  "Kaelis Sharkrider": {
+    "image": "assets/card-163.webp",
+    "template": "vaelora"
+  },
+  "Karkals": {
+    "image": "assets/card-164.webp",
+    "template": "vaelora"
+  },
+  "Nymaras Tidecaller": {
+    "image": "assets/card-165.webp",
+    "template": "vaelora"
+  },
+  "Saelira Reefstalker": {
+    "image": "assets/card-166.webp",
+    "template": "vaelora"
+  },
+  "The Coral Trinity": {
+    "image": "assets/card-167.webp",
+    "template": "vaelora"
+  },
+  "Tide of Aegeon": {
+    "image": null,
+    "template": "aegeaon"
+  },
+  "Rootsnare Grove": {
+    "image": null,
+    "template": "althyr"
+  },
+  "Overclock Spark": {
+    "image": null,
+    "template": "culzaoun"
+  },
+  "Imperial Command": {
+    "image": null,
+    "template": "doryn"
+  },
+  "Dragon Kata": {
+    "image": null,
+    "template": "drakonia"
+  },
+  "Astral Arrowfall": {
+    "image": null,
+    "template": "elvenon"
+  },
+  "Oath of the Hearth": {
+    "image": null,
+    "template": "evgar"
+  },
+  "Whiteout Roar": {
+    "image": null,
+    "template": "frostulf"
+  },
+  "Scrap Trap": {
+    "image": null,
+    "template": "gobmire"
+  },
+  "War Cry of HagZur": {
+    "image": null,
+    "template": "hagzur"
+  },
+  "Gravecall": {
+    "image": null,
+    "template": "necroth"
+  },
+  "Night Veil": {
+    "image": null,
+    "template": "noctyra"
+  },
+  "Sun Edict": {
+    "image": null,
+    "template": "solar"
+  },
+  "Stonebolt Volley": {
+    "image": null,
+    "template": "stonebarrow"
+  },
+  "Ancient Rootwall": {
+    "image": null,
+    "template": "trollheim"
+  },
+  "Coral Surge": {
+    "image": null,
+    "template": "vaelora"
+  }
+}
